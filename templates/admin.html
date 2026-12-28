@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ban/Pick panel</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+</head>
+<body>
+<div id="info"></div>
+<div id="slots"></div>
+<h3>Songs — click one to fill the selected slot</h3>
+<div class="row">
+<label>Song pack <select id="pack"></select></label>
+<button id="random" disabled>Random song</button>
+</div>
+<div id="songlist"></div>
+<div class="row"><span>Phase:</span><span id="ph"></span>
+<button id="finalize" onclick="api({action:'finalize'})">Finalize ban/pick</button>
+<button id="reset" title="Clear all slots and return to BAN">Reset round</button></div>
+<script src="/static/live.js"></script>
+<script src="{{ url_for('static', filename='admin.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ban/Pick overlay</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='overlay.css') }}">
+</head>
+<body>
+<div id="g"></div>
+<script>const J={{ jacket|tojson }};</script>
+<script src="/static/live.js"></script>
+<script src="{{ url_for('static', filename='overlay.js') }}"></script>
+</body>
+</html>
